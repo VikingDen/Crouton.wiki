@@ -1,4 +1,13 @@
-#### Current version: 1.7
+#### Current version: 1.8
+
+####[1.8](https://github.com/keyboardsurfer/Crouton/tree/1.8)
+
+- Improves support for custom views
+- Smoothing out animations for multiple line Croutons
+- Cleans up Style
+  - Configuration is now available for non-UI information
+  - Style only holds UI-relevant information
+- Introduces DURATION_SHORT and DURATION_LONG constants
 
 ####[1.7](https://github.com/keyboardsurfer/Crouton/tree/1.7)
 
