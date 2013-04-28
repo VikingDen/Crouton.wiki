@@ -1,1 +1,3 @@
-Welcome to the Crouton wiki!
+Contents:
+
+[Changelog](https://github.com/keyboardsurfer/Crouton/wiki/Changelog)
