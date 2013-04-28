@@ -1,0 +1,25 @@
+#### Current version: 1.7
+
+####[1.7](https://github.com/keyboardsurfer/Crouton/tree/1.7)
+
+- `Crouton.setOnClickListener(OnClickListener)` has been introduced.
+- Infinite display of Crouton is possible via `Style.setDuration(Style.DURATION_INFINITE)`
+- Via `Crouton.hide(Crouton)` a Crouton can be hidden.
+
+####[1.6](https://github.com/keyboardsurfer/Crouton/tree/1.6)
+
+- Crouton now can be used on any Android device with **API level 4+**.
+- Changes the package name to `de.keyboardsurfer.android.widget`
+- Adds possibility to set a custom width
+- Can now be added to any ViewGroup (@coreform)
+- Integration with TalkBack (@coreform)
+- Adds Accessibility features (@coreform)
+- Fixes bug that got Crouton out of sync with reality (@coreform)
+- New [LifecycleCallback](https://github.com/keyboardsurfer/Crouton/blob/master/library/src/de/keyboardsurfer/android/widget/crouton/LifecycleCallback.java) (@coreform)
+- initializeCroutonView was refactored, to make it easier on the eyes
+- removes redundant initialization within Style.Builder
+- documentation improvments
+
+#### older versions
+
+Please see the `git log`
