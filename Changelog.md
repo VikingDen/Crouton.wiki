@@ -1,4 +1,4 @@
-#### Current version: 1.8
+#### Current version: 1.8.1
 
 ####[1.8](https://github.com/keyboardsurfer/Crouton/tree/1.8)
 
