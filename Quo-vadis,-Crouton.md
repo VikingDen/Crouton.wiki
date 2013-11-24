@@ -1,4 +1,4 @@
-This small library has quite a few people who like it.
+This small library has quite a hand full of people who like it.
 It does one thing, and it does it well.
 
 I don't want to make it more complicated to use, but fix a few of the [pesky bugs](https://github.com/keyboardsurfer/Crouton/issues?labels=bug&page=1&state=open) that are in there.
