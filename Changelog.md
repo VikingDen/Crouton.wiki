@@ -1,4 +1,11 @@
-#### Current version: 1.8.1
+#### Current version: [1.8.2](https://github.com/keyboardsurfer/Crouton/releases/tag/1.8.2)
+- Building with gradle
+- Now Crouton is available as .jar and .aar file
+- Gravity fixes
+- Translucent ActionBar support
+
+####[1.8.1](https://github.com/keyboardsurfer/Crouton/releases/tag/1.8.1)
+You'll get all the features of 1.8 but without a pesky issue with Configuration.
 
 ####[1.8](https://github.com/keyboardsurfer/Crouton/tree/1.8)
 
