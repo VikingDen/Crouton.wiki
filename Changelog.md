@@ -3,6 +3,8 @@
 - Now Crouton is available as .jar and .aar file
 - Gravity fixes
 - Translucent ActionBar support
+- `Crouton.hide()` allows hiding of a crouton directly
+- Using Java 1.7 compatibility
 
 ####[1.8.1](https://github.com/keyboardsurfer/Crouton/releases/tag/1.8.1)
 You'll get all the features of 1.8 but without a pesky issue with Configuration.
