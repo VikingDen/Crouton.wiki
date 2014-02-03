@@ -1,4 +1,9 @@
-#### Current version: [1.8.2](https://github.com/keyboardsurfer/Crouton/releases/tag/1.8.2)
+#### Current version: [1.8.3](https://github.com/keyboardsurfer/Crouton/releases/tag/1.8.3)
+- Back to Java 1.6 compatibility
+- Allows usage of multiple Gravity attributes (@AngelDevil)
+- Adds setTextColorValue to add colors directly (@AngelDevil)
+
+####[1.8.2](https://github.com/keyboardsurfer/Crouton/releases/tag/1.8.2)
 - Building with gradle
 - Now Crouton is available as .jar and .aar file
 - Gravity fixes
