@@ -20,6 +20,6 @@ In your Activity.onDestroy() make sure to call
 
     Crouton.cancelAllCroutons();
     
-to cancel cancel all scheduled Croutons.
+to cancel all scheduled Croutons.
 
 This is a workaround and further description is available in #24.
