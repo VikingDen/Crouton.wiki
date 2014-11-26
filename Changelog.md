@@ -1,4 +1,9 @@
-#### Current version: [1.8.3](https://github.com/keyboardsurfer/Crouton/releases/tag/1.8.3)
+####Deprecated
+
+Check releases page for [full changelogs](https://github.com/keyboardsurfer/Crouton/releases)
+
+
+####[1.8.3](https://github.com/keyboardsurfer/Crouton/releases/tag/1.8.3)
 - Back to Java 1.6 compatibility
 - Allows usage of multiple Gravity attributes (@AngelDevil)
 - Adds setTextColorValue to add colors directly (@AngelDevil)
